@@ -8,6 +8,9 @@
 ## Objective
 To introduce students to Git and GitHub and enable them to create and manage a structured repository.
 
+## GitHub Repositories
+- **Semester Project (`Spotify Clone`):** [https://github.com/byte-muneeb/Spotify-Clone-SCD-Project-](https://github.com/byte-muneeb/Spotify-Clone-SCD-Project-)
+
 ## Task 1
 Create a GitHub repository named `SCD-Labs` organizing all CSE-301 lab work into a consistent directory structure:
 
@@ -20,10 +23,15 @@ SCD-Labs/
 │   ├── Lab-Manual.pdf
 │   └── Code/
 ├── ...
-└── Lab-11-Git-and-GitHub/
+├── Lab-11-Git-and-GitHub/
+│   ├── README.md
+│   ├── Lab-Manual.pdf
+│   └── Code/
+└── Lab-12-Smart-Timetable-Generator/
     ├── README.md
     ├── Lab-Manual.pdf
     └── Code/
+        └── Smart-Timetable-Generator/
 ```
 
 ## Contents

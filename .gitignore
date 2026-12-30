@@ -1,6 +1,7 @@
 # Node / Vite build outputs and dependencies
 node_modules/
 dist/
+build/
 .vite/
 
 # Python caches and environments
@@ -17,6 +18,17 @@ checkpoint.json
 checkpoint.bak
 checkpoint.json.tmp
 data.txt
+data/db/
+data/backups/
+
+# Separately hosted semester project (pushed to its own repo)
+PROJECT(SPOTIFY CLONE)/
+
+# Local unarranged staging folder, source DOCX & combined submission PDF
+UITU Timetable-LAB12/
+Lab-12-Smart-Timetable-Generator/Lab-Manual.docx
+CSE-301-SCD-All-Labs-Combined.pdf
+24SP-030-SE_Compiled-LABs-PDF-SCD.pdf
 
 # OS and IDE files
 .DS_Store

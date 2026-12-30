@@ -4,6 +4,7 @@
 - **Course:** CSE-301 — Software Construction and Development (Fall 2026)
 - **Student Name:** Muneeb Ahmed Siddiqui
 - **Student ID:** `24SP-030-SE`
+- **Course Project (Spotify Clone):** [https://github.com/byte-muneeb/Spotify-Clone-SCD-Project-](https://github.com/byte-muneeb/Spotify-Clone-SCD-Project-) *(hosted in a separate GitHub repository)*
 
 This repository contains all completed lab manuals, documentation, and source code for **CSE-301 Software Construction and Development**, organized according to the Lab 11 directory structure.
 
@@ -22,6 +23,7 @@ This repository contains all completed lab manuals, documentation, and source co
 | [Lab 09](Lab-09-Test-Driven-Development/) | Test-Driven Development (TDD) | Dec 7, 2026 | `unittest` suites: Temperature Converter, String Utilities, `BankAccount`, `ShoppingCart` |
 | [Lab 10](Lab-10-GUI-Development-using-AI/) | GUI Development using AI | Dec 7, 2026 | **UITU Student Portal** (Figma Make — React 19, TypeScript, Vite 8, Tailwind 4) |
 | [Lab 11](Lab-11-Git-and-GitHub/) | Git and GitHub | Dec 14, 2026 | Structured `SCD-Labs` repository setup & Lab 11 manual |
+| [Lab 12](Lab-12-Smart-Timetable-Generator/) | Smart University Timetable Generator (Open-Ended Lab) | Dec 30, 2026 | **UIT Smart Timetable Generator** (PySide6, CSP Scheduler, Conflict Validator, AI Assistant, 44 unit tests) |
 
 ## Repository Structure
 
@@ -86,10 +88,15 @@ SCD-Labs/
 │   ├── Lab-Manual.pdf
 │   └── Code/
 │       └── UITU PORTAL/
-└── Lab-11-Git-and-GitHub/
+├── Lab-11-Git-and-GitHub/
+│   ├── README.md
+│   ├── Lab-Manual.pdf
+│   └── Code/
+└── Lab-12-Smart-Timetable-Generator/
     ├── README.md
     ├── Lab-Manual.pdf
     └── Code/
+        └── Smart-Timetable-Generator/
 ```
 
 ## Quick Start
@@ -109,3 +116,18 @@ cd "Lab-10-GUI-Development-using-AI/Code/UITU PORTAL/UIT portal"
 pnpm install
 pnpm dev
 ```
+
+### Lab 12 — UIT Smart University Timetable Generator (PySide6)
+```bash
+cd "Lab-12-Smart-Timetable-Generator/Code/Smart-Timetable-Generator"
+python -m venv .venv
+.\.venv\Scripts\python -m pip install -r requirements.txt
+.\.venv\Scripts\python -m src.main
+```
+Run unit tests:
+```bash
+python -m unittest discover -s tests -t . -v
+```
+
+## Course Project
+- **Spotify Clone (CSE-301 Semester Project):** [https://spotify-clone-scd-project.vercel.app](https://github.com/byte-muneeb/Spotify-Clone-SCD-Project-) — maintained and pushed in its own dedicated GitHub repository.
