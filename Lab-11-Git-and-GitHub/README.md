@@ -9,6 +9,7 @@
 To introduce students to Git and GitHub and enable them to create and manage a structured repository.
 
 ## GitHub Repositories
+- **CSE-301 Labs Repository (`SCD-Labs`):** [https://github.com/byte-muneeb/SCD-Labs](https://github.com/byte-muneeb/SCD-Labs)
 - **Semester Project (`Spotify Clone`):** [https://github.com/byte-muneeb/Spotify-Clone-SCD-Project-](https://github.com/byte-muneeb/Spotify-Clone-SCD-Project-)
 
 ## Task 1

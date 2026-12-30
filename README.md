@@ -4,6 +4,7 @@
 - **Course:** CSE-301 — Software Construction and Development (Fall 2026)
 - **Student Name:** Muneeb Ahmed Siddiqui
 - **Student ID:** `24SP-030-SE`
+- **Labs Repository (`SCD-Labs`):** [https://github.com/byte-muneeb/SCD-Labs](https://github.com/byte-muneeb/SCD-Labs)
 - **Course Project (Spotify Clone):** [https://github.com/byte-muneeb/Spotify-Clone-SCD-Project-](https://github.com/byte-muneeb/Spotify-Clone-SCD-Project-) *(hosted in a separate GitHub repository)*
 
 This repository contains all completed lab manuals, documentation, and source code for **CSE-301 Software Construction and Development**, organized according to the Lab 11 directory structure.
